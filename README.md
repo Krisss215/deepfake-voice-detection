@@ -11,6 +11,11 @@ Course project for *Advanced Topics in Machine Learning* (HIT): can a classifier
 | `stage1_data_analysis.ipynb` | Stage 1: data analysis, baseline and shortcut checks |
 | `features.py` | Feature extraction: MFCC, LFCC, log-spectrogram, self-supervised (SSL) embeddings |
 | `run_experiments.py` | Every experiment in the stage 2 plan; writes results to `results/` |
+| `augment.py` | Audio degradations: noise, MP3, telephone band (test attacks) and random training augmentation |
+| `run_stage4.py` | Stage 4: robustness to degradations, augmentation, WavLM+LFCC fusion; writes `results/stage4_*` |
+| `train_final.py` | Trains the competition model on all clips and saves `models/final_model.joblib` |
+| `predict.py` | Scores a folder (or CSV) of audio files with the saved model -> `predictions.csv` |
+| `AI_USAGE.md` | How AI tools were used, with the main prompts |
 
 ## Step 1: build the data
 
@@ -64,6 +69,44 @@ Shortcut checks: silence-only 52.2%, source-only 40.8%, random split 29.7% (vs 2
 Full tables are in `results/` (summary, per system, cross-dataset, leave-one-system-out), and
 `stage1_data_analysis.ipynb` is saved with its outputs. The notebook's baseline uses a fixed C=1
 (EER 29.3%); `run_experiments.py` tunes C by nested CV (29.6%).
+
+## Stage 4: robustness, augmentation, fusion
+
+```bash
+python3 run_stage4.py --data data --model data/models/wavlm-base-plus
+```
+
+EER under degradations applied to the test clips (same speaker-disjoint 5-fold CV; "+aug" = training
+folds also hold one randomly degraded copy of every clip):
+
+| Model | clean | noise 20 dB | noise 10 dB | MP3 32 kb/s | telephone |
+| --- | --- | --- | --- | --- | --- |
+| LFCC | 22.6% | 40.3% | 41.6% | 33.8% | 43.4% |
+| log-spectrogram | 17.1% | 39.0% | 39.9% | 32.7% | 43.8% |
+| WavLM | 7.3% | 26.2% | 35.8% | 9.5% | 10.7% |
+| **WavLM +aug** | **6.7%** | **14.0%** | 17.9% | **9.2%** | 8.9% |
+| WavLM+LFCC | 6.4% | 26.2% | 34.7% | 13.9% | 12.6% |
+| WavLM+LFCC +aug | 6.7% | 14.0% | **17.5%** | 9.4% | **8.5%** |
+
+- Noise is the real weakness; MP3 and the phone band barely affect WavLM but break the handcrafted features.
+- Augmentation halves the error under noise and costs nothing on clean audio.
+- Fusion with LFCC does not help: without augmentation it hurts cross-dataset transfer (38%/33% vs 25%/8%).
+- Unseen DAC codecs stay the hardest case (20-34% even with augmentation).
+
+Full tables: `results/stage4_robustness.csv`, `stage4_cross_dataset.csv`, `stage4_unseen_codecs.csv`.
+
+## Competition model
+
+WavLM-base-plus (frozen, layer 4) + logistic regression, trained with augmentation
+(out-of-fold EER 6.7%).
+
+```bash
+python3 train_final.py --data data --config wavlm --aug          # -> models/final_model.joblib
+python3 predict.py path/to/test_audio --out predictions.csv      # file, score, label
+```
+
+`predict.py` reads wav/flac/mp3/ogg/m4a (any sample rate), cuts files longer than 6 s into
+4 s windows and averages them. `score` is the probability of a fake; use it for EER.
 
 ## Data decisions
 

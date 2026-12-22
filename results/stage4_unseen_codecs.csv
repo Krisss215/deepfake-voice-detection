@@ -1,0 +1,41 @@
+model,system,layer,EER_unseen
+wavlm,academicodec_hifi_16k_320d,4,0.06666666666666665
+wavlm,academicodec_hifi_16k_320d_large_uni,4,0.07166666666666666
+wavlm,descript-audio-codec-16khz,4,0.29833333333333334
+wavlm,descript-audio-codec-24khz,4,0.39
+wavlm,descript-audio-codec-44khz,4,0.22333333333333333
+wavlm,encodec_24khz,4,0.005
+wavlm,funcodec-funcodec_en_libritts-16k-gr1nq32ds320,4,0.06333333333333332
+wavlm,funcodec-funcodec_en_libritts-16k-gr8nq32ds320,4,0.09499999999999999
+wavlm,funcodec-funcodec_en_libritts-16k-nq32ds640,4,0.10999999999999999
+wavlm,funcodec-funcodec_zh_en_general_16k_nq32ds640,4,0.15833333333333333
+wavlm +aug,academicodec_hifi_16k_320d,4,0.06166666666666666
+wavlm +aug,academicodec_hifi_16k_320d_large_uni,4,0.06166666666666666
+wavlm +aug,descript-audio-codec-16khz,4,0.2766666666666667
+wavlm +aug,descript-audio-codec-24khz,4,0.34
+wavlm +aug,descript-audio-codec-44khz,4,0.2616666666666667
+wavlm +aug,encodec_24khz,4,0.0
+wavlm +aug,funcodec-funcodec_en_libritts-16k-gr1nq32ds320,4,0.09999999999999999
+wavlm +aug,funcodec-funcodec_en_libritts-16k-gr8nq32ds320,4,0.07166666666666666
+wavlm +aug,funcodec-funcodec_en_libritts-16k-nq32ds640,4,0.07666666666666666
+wavlm +aug,funcodec-funcodec_zh_en_general_16k_nq32ds640,4,0.10833333333333332
+wavlm+lfcc,academicodec_hifi_16k_320d,3,0.06166666666666666
+wavlm+lfcc,academicodec_hifi_16k_320d_large_uni,3,0.05833333333333333
+wavlm+lfcc,descript-audio-codec-16khz,3,0.24
+wavlm+lfcc,descript-audio-codec-24khz,3,0.3833333333333333
+wavlm+lfcc,descript-audio-codec-44khz,3,0.22166666666666662
+wavlm+lfcc,encodec_24khz,3,0.0033333333333333335
+wavlm+lfcc,funcodec-funcodec_en_libritts-16k-gr1nq32ds320,3,0.09999999999999999
+wavlm+lfcc,funcodec-funcodec_en_libritts-16k-gr8nq32ds320,3,0.1333333333333333
+wavlm+lfcc,funcodec-funcodec_en_libritts-16k-nq32ds640,3,0.21833333333333332
+wavlm+lfcc,funcodec-funcodec_zh_en_general_16k_nq32ds640,3,0.29833333333333334
+wavlm+lfcc +aug,academicodec_hifi_16k_320d,4,0.034999999999999996
+wavlm+lfcc +aug,academicodec_hifi_16k_320d_large_uni,4,0.034999999999999996
+wavlm+lfcc +aug,descript-audio-codec-16khz,4,0.2616666666666667
+wavlm+lfcc +aug,descript-audio-codec-24khz,4,0.33166666666666667
+wavlm+lfcc +aug,descript-audio-codec-44khz,4,0.2033333333333333
+wavlm+lfcc +aug,encodec_24khz,4,0.0
+wavlm+lfcc +aug,funcodec-funcodec_en_libritts-16k-gr1nq32ds320,4,0.10166666666666666
+wavlm+lfcc +aug,funcodec-funcodec_en_libritts-16k-gr8nq32ds320,4,0.09499999999999999
+wavlm+lfcc +aug,funcodec-funcodec_en_libritts-16k-nq32ds640,4,0.07499999999999998
+wavlm+lfcc +aug,funcodec-funcodec_zh_en_general_16k_nq32ds640,4,0.20166666666666666

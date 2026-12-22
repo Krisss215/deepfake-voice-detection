@@ -1,0 +1,9 @@
+model,train,test,EER
+wavlm,ASVspoof5,CodecFake,0.24500000000000002
+wavlm,CodecFake,ASVspoof5,0.08166666666666669
+wavlm +aug,ASVspoof5,CodecFake,0.2466666666666667
+wavlm +aug,CodecFake,ASVspoof5,0.07333333333333335
+wavlm+lfcc,ASVspoof5,CodecFake,0.3833333333333333
+wavlm+lfcc,CodecFake,ASVspoof5,0.32666666666666666
+wavlm+lfcc +aug,ASVspoof5,CodecFake,0.2466666666666667
+wavlm+lfcc +aug,CodecFake,ASVspoof5,0.08833333333333333

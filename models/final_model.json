@@ -1,0 +1,15 @@
+{
+ "config": "wavlm",
+ "aug": true,
+ "layer": 4,
+ "C": 0.01,
+ "threshold": 0.370072537510191,
+ "oof_eer": 0.06670437405731522,
+ "fold_layers": [
+  4,
+  4,
+  4,
+  4,
+  4
+ ]
+}

@@ -1,0 +1,922 @@
+{
+ "robustness": [
+  {
+   "model": "lfcc",
+   "representation": "lfcc",
+   "augmented": false,
+   "condition": "clean",
+   "EER": 0.22588989441930618,
+   "CI_low": 0.20344757329678534,
+   "CI_high": 0.25333783405528904,
+   "EER_ASVspoof5": 0.13333333333333333,
+   "EER_CodecFake": 0.36
+  },
+  {
+   "model": "lfcc",
+   "representation": "lfcc",
+   "augmented": false,
+   "condition": "noise_20dB",
+   "EER": 0.4030241327300151,
+   "CI_low": 0.36601068442145285,
+   "CI_high": 0.4338386177282638,
+   "EER_ASVspoof5": 0.33666666666666667,
+   "EER_CodecFake": 0.495
+  },
+  {
+   "model": "lfcc",
+   "representation": "lfcc",
+   "augmented": false,
+   "condition": "noise_10dB",
+   "EER": 0.4159125188536953,
+   "CI_low": 0.3811625444430914,
+   "CI_high": 0.44720052782335984,
+   "EER_ASVspoof5": 0.37166666666666665,
+   "EER_CodecFake": 0.49
+  },
+  {
+   "model": "lfcc",
+   "representation": "lfcc",
+   "augmented": false,
+   "condition": "mp3_32k",
+   "EER": 0.3377187028657617,
+   "CI_low": 0.3062434902379649,
+   "CI_high": 0.3626010239028989,
+   "EER_ASVspoof5": 0.29000000000000004,
+   "EER_CodecFake": 0.43500000000000005
+  },
+  {
+   "model": "lfcc",
+   "representation": "lfcc",
+   "augmented": false,
+   "condition": "telephone",
+   "EER": 0.4338612368024133,
+   "CI_low": 0.40166364415697314,
+   "CI_high": 0.4600490089706923,
+   "EER_ASVspoof5": 0.4066666666666666,
+   "EER_CodecFake": 0.4766666666666667
+  },
+  {
+   "model": "lfcc +aug",
+   "representation": "lfcc",
+   "augmented": true,
+   "condition": "clean",
+   "EER": 0.24187405731523381,
+   "CI_low": 0.21595318110404235,
+   "CI_high": 0.26869420547231515,
+   "EER_ASVspoof5": 0.13,
+   "EER_CodecFake": 0.4083333333333333
+  },
+  {
+   "model": "lfcc +aug",
+   "representation": "lfcc",
+   "augmented": true,
+   "condition": "noise_20dB",
+   "EER": 0.3780806938159879,
+   "CI_low": 0.3432066347691516,
+   "CI_high": 0.4067313066643284,
+   "EER_ASVspoof5": 0.29333333333333333,
+   "EER_CodecFake": 0.4716666666666667
+  },
+  {
+   "model": "lfcc +aug",
+   "representation": "lfcc",
+   "augmented": true,
+   "condition": "noise_10dB",
+   "EER": 0.41507918552036205,
+   "CI_low": 0.38797473178423286,
+   "CI_high": 0.44667772022893254,
+   "EER_ASVspoof5": 0.33499999999999996,
+   "EER_CodecFake": 0.4683333333333333
+  },
+  {
+   "model": "lfcc +aug",
+   "representation": "lfcc",
+   "augmented": true,
+   "condition": "mp3_32k",
+   "EER": 0.3099773755656109,
+   "CI_low": 0.284389779288663,
+   "CI_high": 0.33951233241714035,
+   "EER_ASVspoof5": 0.2566666666666667,
+   "EER_CodecFake": 0.42833333333333334
+  },
+  {
+   "model": "lfcc +aug",
+   "representation": "lfcc",
+   "augmented": true,
+   "condition": "telephone",
+   "EER": 0.32622926093514326,
+   "CI_low": 0.2987102388588248,
+   "CI_high": 0.354467723097823,
+   "EER_ASVspoof5": 0.2633333333333333,
+   "EER_CodecFake": 0.44666666666666666
+  },
+  {
+   "model": "logspec",
+   "representation": "logspec",
+   "augmented": false,
+   "condition": "clean",
+   "EER": 0.17124057315233784,
+   "CI_low": 0.1495830575338291,
+   "CI_high": 0.19196312101763394,
+   "EER_ASVspoof5": 0.16833333333333333,
+   "EER_CodecFake": 0.22499999999999998
+  },
+  {
+   "model": "logspec",
+   "representation": "logspec",
+   "augmented": false,
+   "condition": "noise_20dB",
+   "EER": 0.3901357466063349,
+   "CI_low": 0.35473209881467804,
+   "CI_high": 0.41220687125172384,
+   "EER_ASVspoof5": 0.3783333333333333,
+   "EER_CodecFake": 0.43999999999999995
+  },
+  {
+   "model": "logspec",
+   "representation": "logspec",
+   "augmented": false,
+   "condition": "noise_10dB",
+   "EER": 0.39882730015082957,
+   "CI_low": 0.36773881597158986,
+   "CI_high": 0.43176857373513317,
+   "EER_ASVspoof5": 0.4033333333333333,
+   "EER_CodecFake": 0.45666666666666667
+  },
+  {
+   "model": "logspec",
+   "representation": "logspec",
+   "augmented": false,
+   "condition": "mp3_32k",
+   "EER": 0.32679487179487177,
+   "CI_low": 0.29949066500671373,
+   "CI_high": 0.3556766038799564,
+   "EER_ASVspoof5": 0.32333333333333336,
+   "EER_CodecFake": 0.3466666666666667
+  },
+  {
+   "model": "logspec",
+   "representation": "logspec",
+   "augmented": false,
+   "condition": "telephone",
+   "EER": 0.43779034690799395,
+   "CI_low": 0.40989318454770224,
+   "CI_high": 0.4699898502195557,
+   "EER_ASVspoof5": 0.4666666666666667,
+   "EER_CodecFake": 0.425
+  },
+  {
+   "model": "logspec +aug",
+   "representation": "logspec",
+   "augmented": true,
+   "condition": "clean",
+   "EER": 0.19535067873303164,
+   "CI_low": 0.1720271182641198,
+   "CI_high": 0.21862606918077895,
+   "EER_ASVspoof5": 0.19333333333333336,
+   "EER_CodecFake": 0.245
+  },
+  {
+   "model": "logspec +aug",
+   "representation": "logspec",
+   "augmented": true,
+   "condition": "noise_20dB",
+   "EER": 0.36266214177978884,
+   "CI_low": 0.33126424538668836,
+   "CI_high": 0.39118889588954936,
+   "EER_ASVspoof5": 0.33333333333333337,
+   "EER_CodecFake": 0.42333333333333334
+  },
+  {
+   "model": "logspec +aug",
+   "representation": "logspec",
+   "augmented": true,
+   "condition": "noise_10dB",
+   "EER": 0.3968627450980392,
+   "CI_low": 0.365593599248392,
+   "CI_high": 0.4232973352118074,
+   "EER_ASVspoof5": 0.38166666666666665,
+   "EER_CodecFake": 0.45666666666666667
+  },
+  {
+   "model": "logspec +aug",
+   "representation": "logspec",
+   "augmented": true,
+   "condition": "mp3_32k",
+   "EER": 0.26878205128205124,
+   "CI_low": 0.24005039157782768,
+   "CI_high": 0.28775223179915027,
+   "EER_ASVspoof5": 0.28,
+   "EER_CodecFake": 0.30000000000000004
+  },
+  {
+   "model": "logspec +aug",
+   "representation": "logspec",
+   "augmented": true,
+   "condition": "telephone",
+   "EER": 0.29708898944193063,
+   "CI_low": 0.26751866947439923,
+   "CI_high": 0.3231706728480124,
+   "EER_ASVspoof5": 0.24500000000000002,
+   "EER_CodecFake": 0.39166666666666666
+  },
+  {
+   "model": "wavlm",
+   "representation": "wavlm",
+   "augmented": false,
+   "condition": "clean",
+   "EER": 0.07343137254901963,
+   "CI_low": 0.056877242344545574,
+   "CI_high": 0.08839151603611616,
+   "EER_ASVspoof5": 0.01666666666666669,
+   "EER_CodecFake": 0.1433333333333333
+  },
+  {
+   "model": "wavlm",
+   "representation": "wavlm",
+   "augmented": false,
+   "condition": "noise_20dB",
+   "EER": 0.2620550527903469,
+   "CI_low": 0.2156317348263101,
+   "CI_high": 0.29418821508633425,
+   "EER_ASVspoof5": 0.08999999999999998,
+   "EER_CodecFake": 0.38166666666666665
+  },
+  {
+   "model": "wavlm",
+   "representation": "wavlm",
+   "augmented": false,
+   "condition": "noise_10dB",
+   "EER": 0.35819758672699853,
+   "CI_low": 0.3119932414907947,
+   "CI_high": 0.38887070876240587,
+   "EER_ASVspoof5": 0.21499999999999997,
+   "EER_CodecFake": 0.43166666666666664
+  },
+  {
+   "model": "wavlm",
+   "representation": "wavlm",
+   "augmented": false,
+   "condition": "mp3_32k",
+   "EER": 0.09501131221719455,
+   "CI_low": 0.07299380575391405,
+   "CI_high": 0.11155449845172742,
+   "EER_ASVspoof5": 0.02000000000000001,
+   "EER_CodecFake": 0.20333333333333337
+  },
+  {
+   "model": "wavlm",
+   "representation": "wavlm",
+   "augmented": false,
+   "condition": "telephone",
+   "EER": 0.10650075414781299,
+   "CI_low": 0.08586712140374167,
+   "CI_high": 0.12652872635845203,
+   "EER_ASVspoof5": 0.023333333333333324,
+   "EER_CodecFake": 0.21999999999999997
+  },
+  {
+   "model": "wavlm +aug",
+   "representation": "wavlm",
+   "augmented": true,
+   "condition": "clean",
+   "EER": 0.06670437405731522,
+   "CI_low": 0.05227768362436298,
+   "CI_high": 0.08038404325517338,
+   "EER_ASVspoof5": 0.008333333333333356,
+   "EER_CodecFake": 0.14499999999999996
+  },
+  {
+   "model": "wavlm +aug",
+   "representation": "wavlm",
+   "augmented": true,
+   "condition": "noise_20dB",
+   "EER": 0.14013574660633485,
+   "CI_low": 0.11709293979212893,
+   "CI_high": 0.15885346053949104,
+   "EER_ASVspoof5": 0.044999999999999984,
+   "EER_CodecFake": 0.25833333333333336
+  },
+  {
+   "model": "wavlm +aug",
+   "representation": "wavlm",
+   "augmented": true,
+   "condition": "noise_10dB",
+   "EER": 0.17853318250377076,
+   "CI_low": 0.15455359642885186,
+   "CI_high": 0.20439864689691856,
+   "EER_ASVspoof5": 0.10333333333333336,
+   "EER_CodecFake": 0.2866666666666666
+  },
+  {
+   "model": "wavlm +aug",
+   "representation": "wavlm",
+   "augmented": true,
+   "condition": "mp3_32k",
+   "EER": 0.09164781297134239,
+   "CI_low": 0.07157661429912134,
+   "CI_high": 0.10598658952994645,
+   "EER_ASVspoof5": 0.01833333333333334,
+   "EER_CodecFake": 0.19333333333333336
+  },
+  {
+   "model": "wavlm +aug",
+   "representation": "wavlm",
+   "augmented": true,
+   "condition": "telephone",
+   "EER": 0.08941553544494724,
+   "CI_low": 0.07389073642730513,
+   "CI_high": 0.10739611713978542,
+   "EER_ASVspoof5": 0.02000000000000001,
+   "EER_CodecFake": 0.19999999999999998
+  },
+  {
+   "model": "wavlm+lfcc",
+   "representation": "wavlm+lfcc",
+   "augmented": false,
+   "condition": "clean",
+   "EER": 0.06390648567119156,
+   "CI_low": 0.05133197579473991,
+   "CI_high": 0.08023539670433072,
+   "EER_ASVspoof5": 0.01666666666666669,
+   "EER_CodecFake": 0.13999999999999999
+  },
+  {
+   "model": "wavlm+lfcc",
+   "representation": "wavlm+lfcc",
+   "augmented": false,
+   "condition": "noise_20dB",
+   "EER": 0.2620550527903469,
+   "CI_low": 0.22601394111230827,
+   "CI_high": 0.2911079193231942,
+   "EER_ASVspoof5": 0.10500000000000004,
+   "EER_CodecFake": 0.37833333333333335
+  },
+  {
+   "model": "wavlm+lfcc",
+   "representation": "wavlm+lfcc",
+   "augmented": false,
+   "condition": "noise_10dB",
+   "EER": 0.3469758672699849,
+   "CI_low": 0.30890899905506336,
+   "CI_high": 0.3762882460577362,
+   "EER_ASVspoof5": 0.20999999999999996,
+   "EER_CodecFake": 0.41833333333333333
+  },
+  {
+   "model": "wavlm+lfcc",
+   "representation": "wavlm+lfcc",
+   "augmented": false,
+   "condition": "mp3_32k",
+   "EER": 0.138736802413273,
+   "CI_low": 0.11922256464488923,
+   "CI_high": 0.16019804565940668,
+   "EER_ASVspoof5": 0.06333333333333335,
+   "EER_CodecFake": 0.24833333333333335
+  },
+  {
+   "model": "wavlm+lfcc",
+   "representation": "wavlm+lfcc",
+   "augmented": false,
+   "condition": "telephone",
+   "EER": 0.1261161387631976,
+   "CI_low": 0.10407154432069195,
+   "CI_high": 0.14820366093446713,
+   "EER_ASVspoof5": 0.041666666666666685,
+   "EER_CodecFake": 0.2533333333333333
+  },
+  {
+   "model": "wavlm+lfcc +aug",
+   "representation": "wavlm+lfcc",
+   "augmented": true,
+   "condition": "clean",
+   "EER": 0.06726998491704372,
+   "CI_low": 0.04866509068880927,
+   "CI_high": 0.07947117711177867,
+   "EER_ASVspoof5": 0.010000000000000005,
+   "EER_CodecFake": 0.1333333333333333
+  },
+  {
+   "model": "wavlm+lfcc +aug",
+   "representation": "wavlm+lfcc",
+   "augmented": true,
+   "condition": "noise_20dB",
+   "EER": 0.14013574660633485,
+   "CI_low": 0.11662717938974143,
+   "CI_high": 0.15984390829262377,
+   "EER_ASVspoof5": 0.04833333333333332,
+   "EER_CodecFake": 0.26166666666666666
+  },
+  {
+   "model": "wavlm+lfcc +aug",
+   "representation": "wavlm+lfcc",
+   "augmented": true,
+   "condition": "noise_10dB",
+   "EER": 0.17516968325791857,
+   "CI_low": 0.15084206013978307,
+   "CI_high": 0.1982438235454873,
+   "EER_ASVspoof5": 0.11166666666666664,
+   "EER_CodecFake": 0.2866666666666666
+  },
+  {
+   "model": "wavlm+lfcc +aug",
+   "representation": "wavlm+lfcc",
+   "augmented": true,
+   "condition": "mp3_32k",
+   "EER": 0.09361236802413275,
+   "CI_low": 0.07128946060859202,
+   "CI_high": 0.10890074818553155,
+   "EER_ASVspoof5": 0.013333333333333322,
+   "EER_CodecFake": 0.18999999999999997
+  },
+  {
+   "model": "wavlm+lfcc +aug",
+   "representation": "wavlm+lfcc",
+   "augmented": true,
+   "condition": "telephone",
+   "EER": 0.0854864253393665,
+   "CI_low": 0.0668867742208433,
+   "CI_high": 0.1023937145926052,
+   "EER_ASVspoof5": 0.011666666666666672,
+   "EER_CodecFake": 0.18999999999999997
+  }
+ ],
+ "cross_dataset": [
+  {
+   "model": "wavlm",
+   "train": "ASVspoof5",
+   "test": "CodecFake",
+   "EER": 0.24500000000000002
+  },
+  {
+   "model": "wavlm",
+   "train": "CodecFake",
+   "test": "ASVspoof5",
+   "EER": 0.08166666666666669
+  },
+  {
+   "model": "wavlm +aug",
+   "train": "ASVspoof5",
+   "test": "CodecFake",
+   "EER": 0.2466666666666667
+  },
+  {
+   "model": "wavlm +aug",
+   "train": "CodecFake",
+   "test": "ASVspoof5",
+   "EER": 0.07333333333333335
+  },
+  {
+   "model": "wavlm+lfcc",
+   "train": "ASVspoof5",
+   "test": "CodecFake",
+   "EER": 0.3833333333333333
+  },
+  {
+   "model": "wavlm+lfcc",
+   "train": "CodecFake",
+   "test": "ASVspoof5",
+   "EER": 0.32666666666666666
+  },
+  {
+   "model": "wavlm+lfcc +aug",
+   "train": "ASVspoof5",
+   "test": "CodecFake",
+   "EER": 0.2466666666666667
+  },
+  {
+   "model": "wavlm+lfcc +aug",
+   "train": "CodecFake",
+   "test": "ASVspoof5",
+   "EER": 0.08833333333333333
+  }
+ ],
+ "unseen_codecs": [
+  {
+   "model": "wavlm",
+   "system": "academicodec_hifi_16k_320d",
+   "layer": 4,
+   "EER_unseen": 0.06666666666666665
+  },
+  {
+   "model": "wavlm",
+   "system": "academicodec_hifi_16k_320d_large_uni",
+   "layer": 4,
+   "EER_unseen": 0.07166666666666666
+  },
+  {
+   "model": "wavlm",
+   "system": "descript-audio-codec-16khz",
+   "layer": 4,
+   "EER_unseen": 0.29833333333333334
+  },
+  {
+   "model": "wavlm",
+   "system": "descript-audio-codec-24khz",
+   "layer": 4,
+   "EER_unseen": 0.39
+  },
+  {
+   "model": "wavlm",
+   "system": "descript-audio-codec-44khz",
+   "layer": 4,
+   "EER_unseen": 0.22333333333333333
+  },
+  {
+   "model": "wavlm",
+   "system": "encodec_24khz",
+   "layer": 4,
+   "EER_unseen": 0.005
+  },
+  {
+   "model": "wavlm",
+   "system": "funcodec-funcodec_en_libritts-16k-gr1nq32ds320",
+   "layer": 4,
+   "EER_unseen": 0.06333333333333332
+  },
+  {
+   "model": "wavlm",
+   "system": "funcodec-funcodec_en_libritts-16k-gr8nq32ds320",
+   "layer": 4,
+   "EER_unseen": 0.09499999999999999
+  },
+  {
+   "model": "wavlm",
+   "system": "funcodec-funcodec_en_libritts-16k-nq32ds640",
+   "layer": 4,
+   "EER_unseen": 0.10999999999999999
+  },
+  {
+   "model": "wavlm",
+   "system": "funcodec-funcodec_zh_en_general_16k_nq32ds640",
+   "layer": 4,
+   "EER_unseen": 0.15833333333333333
+  },
+  {
+   "model": "wavlm +aug",
+   "system": "academicodec_hifi_16k_320d",
+   "layer": 4,
+   "EER_unseen": 0.06166666666666666
+  },
+  {
+   "model": "wavlm +aug",
+   "system": "academicodec_hifi_16k_320d_large_uni",
+   "layer": 4,
+   "EER_unseen": 0.06166666666666666
+  },
+  {
+   "model": "wavlm +aug",
+   "system": "descript-audio-codec-16khz",
+   "layer": 4,
+   "EER_unseen": 0.2766666666666667
+  },
+  {
+   "model": "wavlm +aug",
+   "system": "descript-audio-codec-24khz",
+   "layer": 4,
+   "EER_unseen": 0.34
+  },
+  {
+   "model": "wavlm +aug",
+   "system": "descript-audio-codec-44khz",
+   "layer": 4,
+   "EER_unseen": 0.2616666666666667
+  },
+  {
+   "model": "wavlm +aug",
+   "system": "encodec_24khz",
+   "layer": 4,
+   "EER_unseen": 0.0
+  },
+  {
+   "model": "wavlm +aug",
+   "system": "funcodec-funcodec_en_libritts-16k-gr1nq32ds320",
+   "layer": 4,
+   "EER_unseen": 0.09999999999999999
+  },
+  {
+   "model": "wavlm +aug",
+   "system": "funcodec-funcodec_en_libritts-16k-gr8nq32ds320",
+   "layer": 4,
+   "EER_unseen": 0.07166666666666666
+  },
+  {
+   "model": "wavlm +aug",
+   "system": "funcodec-funcodec_en_libritts-16k-nq32ds640",
+   "layer": 4,
+   "EER_unseen": 0.07666666666666666
+  },
+  {
+   "model": "wavlm +aug",
+   "system": "funcodec-funcodec_zh_en_general_16k_nq32ds640",
+   "layer": 4,
+   "EER_unseen": 0.10833333333333332
+  },
+  {
+   "model": "wavlm+lfcc",
+   "system": "academicodec_hifi_16k_320d",
+   "layer": 3,
+   "EER_unseen": 0.06166666666666666
+  },
+  {
+   "model": "wavlm+lfcc",
+   "system": "academicodec_hifi_16k_320d_large_uni",
+   "layer": 3,
+   "EER_unseen": 0.05833333333333333
+  },
+  {
+   "model": "wavlm+lfcc",
+   "system": "descript-audio-codec-16khz",
+   "layer": 3,
+   "EER_unseen": 0.24
+  },
+  {
+   "model": "wavlm+lfcc",
+   "system": "descript-audio-codec-24khz",
+   "layer": 3,
+   "EER_unseen": 0.3833333333333333
+  },
+  {
+   "model": "wavlm+lfcc",
+   "system": "descript-audio-codec-44khz",
+   "layer": 3,
+   "EER_unseen": 0.22166666666666662
+  },
+  {
+   "model": "wavlm+lfcc",
+   "system": "encodec_24khz",
+   "layer": 3,
+   "EER_unseen": 0.0033333333333333335
+  },
+  {
+   "model": "wavlm+lfcc",
+   "system": "funcodec-funcodec_en_libritts-16k-gr1nq32ds320",
+   "layer": 3,
+   "EER_unseen": 0.09999999999999999
+  },
+  {
+   "model": "wavlm+lfcc",
+   "system": "funcodec-funcodec_en_libritts-16k-gr8nq32ds320",
+   "layer": 3,
+   "EER_unseen": 0.1333333333333333
+  },
+  {
+   "model": "wavlm+lfcc",
+   "system": "funcodec-funcodec_en_libritts-16k-nq32ds640",
+   "layer": 3,
+   "EER_unseen": 0.21833333333333332
+  },
+  {
+   "model": "wavlm+lfcc",
+   "system": "funcodec-funcodec_zh_en_general_16k_nq32ds640",
+   "layer": 3,
+   "EER_unseen": 0.29833333333333334
+  },
+  {
+   "model": "wavlm+lfcc +aug",
+   "system": "academicodec_hifi_16k_320d",
+   "layer": 4,
+   "EER_unseen": 0.034999999999999996
+  },
+  {
+   "model": "wavlm+lfcc +aug",
+   "system": "academicodec_hifi_16k_320d_large_uni",
+   "layer": 4,
+   "EER_unseen": 0.034999999999999996
+  },
+  {
+   "model": "wavlm+lfcc +aug",
+   "system": "descript-audio-codec-16khz",
+   "layer": 4,
+   "EER_unseen": 0.2616666666666667
+  },
+  {
+   "model": "wavlm+lfcc +aug",
+   "system": "descript-audio-codec-24khz",
+   "layer": 4,
+   "EER_unseen": 0.33166666666666667
+  },
+  {
+   "model": "wavlm+lfcc +aug",
+   "system": "descript-audio-codec-44khz",
+   "layer": 4,
+   "EER_unseen": 0.2033333333333333
+  },
+  {
+   "model": "wavlm+lfcc +aug",
+   "system": "encodec_24khz",
+   "layer": 4,
+   "EER_unseen": 0.0
+  },
+  {
+   "model": "wavlm+lfcc +aug",
+   "system": "funcodec-funcodec_en_libritts-16k-gr1nq32ds320",
+   "layer": 4,
+   "EER_unseen": 0.10166666666666666
+  },
+  {
+   "model": "wavlm+lfcc +aug",
+   "system": "funcodec-funcodec_en_libritts-16k-gr8nq32ds320",
+   "layer": 4,
+   "EER_unseen": 0.09499999999999999
+  },
+  {
+   "model": "wavlm+lfcc +aug",
+   "system": "funcodec-funcodec_en_libritts-16k-nq32ds640",
+   "layer": 4,
+   "EER_unseen": 0.07499999999999998
+  },
+  {
+   "model": "wavlm+lfcc +aug",
+   "system": "funcodec-funcodec_zh_en_general_16k_nq32ds640",
+   "layer": 4,
+   "EER_unseen": 0.20166666666666666
+  }
+ ],
+ "picked": {
+  "lfcc": [
+   {
+    "layer": null,
+    "C": 0.01
+   },
+   {
+    "layer": null,
+    "C": 0.01
+   },
+   {
+    "layer": null,
+    "C": 0.1
+   },
+   {
+    "layer": null,
+    "C": 1.0
+   },
+   {
+    "layer": null,
+    "C": 0.001
+   }
+  ],
+  "lfcc +aug": [
+   {
+    "layer": null,
+    "C": 0.01
+   },
+   {
+    "layer": null,
+    "C": 0.01
+   },
+   {
+    "layer": null,
+    "C": 0.1
+   },
+   {
+    "layer": null,
+    "C": 0.01
+   },
+   {
+    "layer": null,
+    "C": 0.01
+   }
+  ],
+  "logspec": [
+   {
+    "layer": null,
+    "C": 1.0
+   },
+   {
+    "layer": null,
+    "C": 1.0
+   },
+   {
+    "layer": null,
+    "C": 1.0
+   },
+   {
+    "layer": null,
+    "C": 1.0
+   },
+   {
+    "layer": null,
+    "C": 1.0
+   }
+  ],
+  "logspec +aug": [
+   {
+    "layer": null,
+    "C": 1.0
+   },
+   {
+    "layer": null,
+    "C": 1.0
+   },
+   {
+    "layer": null,
+    "C": 1.0
+   },
+   {
+    "layer": null,
+    "C": 1.0
+   },
+   {
+    "layer": null,
+    "C": 1.0
+   }
+  ],
+  "wavlm": [
+   {
+    "layer": 4,
+    "C": 0.1
+   },
+   {
+    "layer": 4,
+    "C": 1.0
+   },
+   {
+    "layer": 3,
+    "C": 0.1
+   },
+   {
+    "layer": 4,
+    "C": 0.01
+   },
+   {
+    "layer": 3,
+    "C": 0.01
+   }
+  ],
+  "wavlm +aug": [
+   {
+    "layer": 4,
+    "C": 0.1
+   },
+   {
+    "layer": 4,
+    "C": 0.1
+   },
+   {
+    "layer": 4,
+    "C": 0.01
+   },
+   {
+    "layer": 4,
+    "C": 0.01
+   },
+   {
+    "layer": 4,
+    "C": 0.1
+   }
+  ],
+  "wavlm+lfcc": [
+   {
+    "layer": 4,
+    "C": 0.1
+   },
+   {
+    "layer": 3,
+    "C": 1.0
+   },
+   {
+    "layer": 3,
+    "C": 0.1
+   },
+   {
+    "layer": 5,
+    "C": 0.1
+   },
+   {
+    "layer": 4,
+    "C": 0.1
+   }
+  ],
+  "wavlm+lfcc +aug": [
+   {
+    "layer": 4,
+    "C": 0.01
+   },
+   {
+    "layer": 4,
+    "C": 0.1
+   },
+   {
+    "layer": 4,
+    "C": 0.01
+   },
+   {
+    "layer": 4,
+    "C": 0.01
+   },
+   {
+    "layer": 4,
+    "C": 0.1
+   }
+  ]
+ },
+ "conditions": [
+  "clean",
+  "noise_20dB",
+  "noise_10dB",
+  "mp3_32k",
+  "telephone"
+ ],
+ "n": 1484
+}
