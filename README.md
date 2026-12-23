@@ -15,6 +15,7 @@ Course project for *Advanced Topics in Machine Learning* (HIT): can a classifier
 | `run_stage4.py` | Stage 4: robustness to degradations, augmentation, WavLM+LFCC fusion; writes `results/stage4_*` |
 | `train_final.py` | Trains the competition model on all clips and saves `models/final_model.joblib` |
 | `predict.py` | Scores a folder (or CSV) of audio files with the saved model -> `predictions.csv` |
+| `make_figures.py` | Draws the figures in `figures/` from the CSV files in `results/` |
 | `AI_USAGE.md` | How AI tools were used, with the main prompts |
 
 ## Step 1: build the data
@@ -57,6 +58,13 @@ All scores are out-of-fold with speaker-disjoint folds, and hyperparameters (reg
 
 ## Results (first full run, 1,484 clips, speaker-disjoint 5-fold CV)
 
+![EER by model](figures/1_eer_by_model.png)
+
+![Cross-dataset](figures/2_cross_dataset.png)
+
+![Unseen systems](figures/3_unseen_systems.png)
+
+
 | Features + logistic regression | EER all [95% CI] | within ASVspoof 5 | within CodecFake | train CodecFake → test ASVspoof 5 | train ASVspoof 5 → test CodecFake |
 | --- | --- | --- | --- | --- | --- |
 | MFCC (baseline) | 29.6% [26.7–32.1] | 19.3% | 43.7% | 45.0% | 48.3% |
@@ -75,6 +83,8 @@ Full tables are in `results/` (summary, per system, cross-dataset, leave-one-sys
 ```bash
 python3 run_stage4.py --data data --model data/models/wavlm-base-plus
 ```
+
+![Robustness](figures/4_robustness.png)
 
 EER under degradations applied to the test clips (same speaker-disjoint 5-fold CV; "+aug" = training
 folds also hold one randomly degraded copy of every clip):
