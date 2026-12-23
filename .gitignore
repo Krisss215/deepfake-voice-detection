@@ -5,3 +5,9 @@ __pycache__/
 *.pyc
 .DS_Store
 .ipynb_checkpoints/
+data
+.idea/
+features_cache.npz
+stage1_results.json
+results_demo/
+/*.csv
