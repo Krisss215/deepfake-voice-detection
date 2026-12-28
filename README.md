@@ -63,6 +63,7 @@ once `data/` exists.
 | `predict.py` | Scores a folder (or CSV) of audio files with the saved model -> `predictions.csv` |
 | `make_figures.py` | Draws the figures in `figures/` from the CSV files in `results/` |
 | `requirements.txt` | Python packages for all scripts |
+| `AI_USAGE.md` | How AI tools were used, with the main prompts |
 
 ## Building the data (details)
 
