@@ -61,6 +61,7 @@ once `data/` exists.
 | `run_stage4.py` | Stage 4: robustness to degradations, augmentation, WavLM+LFCC fusion; writes `results/stage4_*` |
 | `train_final.py` | Trains the competition model on all clips and saves `models/final_model.joblib` |
 | `predict.py` | Scores a folder (or CSV) of audio files with the saved model -> `predictions.csv` |
+| `demo_pair.py` | Picks a real/fake clip pair of one speaker for the presentation demo (`demo_pair/`, not committed) |
 | `make_figures.py` | Draws the figures in `figures/` from the CSV files in `results/` |
 | `requirements.txt` | Python packages for all scripts |
 | `AI_USAGE.md` | How AI tools were used, with the main prompts |
