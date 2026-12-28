@@ -2,6 +2,52 @@
 
 Course project for *Advanced Topics in Machine Learning* (HIT): can a classifier detect synthetic speech, including speech made by a spoofing method it never saw during training?
 
+## Quick start
+
+### 1. Download the code and install the packages
+
+```bash
+git clone https://github.com/Krisss215/deepfake-voice-detection.git
+cd deepfake-voice-detection
+pip install -r requirements.txt
+```
+
+Use Python 3.10 or newer (a conda or venv environment is recommended). `run_stage4.py` also
+needs [ffmpeg](https://ffmpeg.org) on the PATH for the MP3 degradation (`brew install ffmpeg` on macOS).
+
+### 2a. Score your own audio with the trained model (5 minutes)
+
+The trained competition model is in the repository (`models/final_model.joblib`); it only needs
+the frozen WavLM model. `download_models.py` fetches it (and wav2vec2, ~760 MB in total) into `data/models/`:
+
+```bash
+python download_models.py
+python predict.py path/to/audio_folder --out predictions.csv
+```
+
+`predictions.csv` has one row per file: `file`, `score` (probability that the clip is fake, 0-1)
+and `label` (`spoof` / `bonafide`). Any wav/flac/mp3/ogg/m4a file at any sample rate works.
+
+### 2b. Reproduce every result (several hours)
+
+Run the steps in this order; each one uses the output of the one before:
+
+```bash
+python build_dataset.py --out data                      # 1. dataset -> data/train.csv + data/wav/   (1-2 h)
+python build_dataset.py --out data --only librispeech   #    real-only source (M-AILABS is offline)
+python download_models.py                               # 2. wav2vec2-base + WavLM-base-plus -> data/models/
+python run_experiments.py --data data \
+    --ssl-models data/models/wav2vec2-base data/models/wavlm-base-plus   # 3. stages 1-3 -> results/
+python run_stage4.py --data data --model data/models/wavlm-base-plus     # 4. stage 4 -> results/stage4_*
+python train_final.py --data data --config wavlm --aug  # 5. competition model -> models/final_model.joblib
+python make_figures.py                                  # 6. figures -> figures/
+```
+
+On a laptop CPU steps 3 and 4 take about an hour each, mostly for the WavLM features. Both can be
+stopped and resumed: add `--cache results/cache --budget 600` and run the same command again until it
+finishes. `stage1_data_analysis.ipynb` (data review and baseline) can be opened in Jupyter or PyCharm
+once `data/` exists.
+
 ## Files
 
 | File | What it does |
@@ -16,9 +62,10 @@ Course project for *Advanced Topics in Machine Learning* (HIT): can a classifier
 | `train_final.py` | Trains the competition model on all clips and saves `models/final_model.joblib` |
 | `predict.py` | Scores a folder (or CSV) of audio files with the saved model -> `predictions.csv` |
 | `make_figures.py` | Draws the figures in `figures/` from the CSV files in `results/` |
+| `requirements.txt` | Python packages for all scripts |
 | `AI_USAGE.md` | How AI tools were used, with the main prompts |
 
-## Step 1: build the data
+## Building the data (details)
 
 ```bash
 pip install numpy pandas soundfile soxr requests pyarrow huggingface_hub remotezip
@@ -47,7 +94,7 @@ In `train.csv` these rows have `source=LibriSpeech`; the analysis treats every r
 If one source fails, rerun only that one, e.g. `python3 build_dataset.py --out data --only mailabs`.
 If you downloaded an archive in the browser, pass its local path instead of the URL (see `--help`).
 
-## Step 2: run the experiments
+## Running the experiments (details)
 
 ```bash
 pip install librosa scikit-learn torch transformers

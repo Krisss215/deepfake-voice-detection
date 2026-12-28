@@ -1,0 +1,17 @@
+# Python 3.10+ (tested with 3.10 and 3.13)
+numpy
+pandas
+scipy
+scikit-learn
+librosa
+soundfile
+joblib
+matplotlib
+torch
+transformers
+# only needed to rebuild the dataset (build_dataset.py, download_models.py)
+soxr
+requests
+pyarrow
+huggingface_hub
+remotezip
